@@ -1,0 +1,28 @@
+# Secrets & credentials
+.env
+callender_api_agent_key.json
+*service*account*.json
+*_key.json
+
+# Local databases & vector store
+*.db
+*.db-shm
+*.db-wal
+medical_assistant/
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.conda/
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+
+# Local audit notes
+PROJECT_FLAWS.md
